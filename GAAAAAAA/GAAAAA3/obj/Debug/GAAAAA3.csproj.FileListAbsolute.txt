@@ -1,0 +1,7 @@
+D:\GAAAAAAA\GAAAAA3\bin\Debug\GAAAAA3.exe.config
+D:\GAAAAAAA\GAAAAA3\bin\Debug\GAAAAA3.exe
+D:\GAAAAAAA\GAAAAA3\bin\Debug\GAAAAA3.pdb
+D:\GAAAAAAA\GAAAAA3\obj\Debug\GAAAAA3.csproj.AssemblyReference.cache
+D:\GAAAAAAA\GAAAAA3\obj\Debug\GAAAAA3.csproj.CoreCompileInputs.cache
+D:\GAAAAAAA\GAAAAA3\obj\Debug\GAAAAA3.exe
+D:\GAAAAAAA\GAAAAA3\obj\Debug\GAAAAA3.pdb
